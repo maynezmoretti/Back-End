@@ -24,14 +24,26 @@
 <body>
     <header>
         <h1>📋 SENAI Order Flow</h1>
-        <nav>
-            <a href="{{ route('pedidos.index') }}" class="{{ request()->routeIs('pedidos.*') ? 'ativo' : '' }}">Pedidos & Cotações</a>
-            <a href="{{ route('clientes.index') }}" class="{{ request()->routeIs('clientes.*') ? 'ativo' : '' }}">Clientes & Crédito (1:1)</a>
-        </nav>
+            <nav>
+        <a href="{{ route('pedidos.index') }}"
+        class="{{ request()->routeIs('pedidos.*') ? 'ativo' : '' }}">
+            Pedidos & Cotações
+        </a>
+
+        <a href="{{ route('clientes.index') }}"
+        class="{{ request()->routeIs('clientes.*') ? 'ativo' : '' }}">
+            Clientes & Crédito (1:1)
+        </a>
+
+        <a href="{{ route('produtos.index') }}"
+        class="{{ request()->routeIs('produtos.*') ? 'ativo' : '' }}">
+            Produtos
+        </a>
+            </nav>
     </header>
 
     <main class="container">
-        @yield('conteudo')
+        @yield('content')
     </main>
 
     <footer>
